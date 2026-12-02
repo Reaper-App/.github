@@ -24,7 +24,7 @@ Construímos o produto inteiro em casa: servidor, aplicação web, app para Wind
 
 ## Produto
 
-| | |
+| Recurso | O que faz |
 | --- | --- |
 | **Comunidades** | Servidores, canais de texto e de voz, cargos e permissões, moderação |
 | **Chamadas** | Voz e vídeo com criptografia de ponta a ponta |
